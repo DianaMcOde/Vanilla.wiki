@@ -4,6 +4,9 @@
   <summary>Welcome To Iceberg</summary>
 
   * [Home](https://github.com/DianaMcOde/Vanilla/wiki/Home)
+
+</details>
+
 <details>
   <summary>Test Pages</summary>
 
@@ -11,6 +14,7 @@
   *  [test page 3](https://github.com/DianaMcOde/Vanilla/wiki/test-page-3)
 
 </details>
+
 
 
 
