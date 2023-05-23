@@ -1,7 +1,19 @@
-### Custom sidebar
+### Table of Contents
 
-[Home](https://github.com/DianaMcOde/Vanilla/wiki/Home)
+<details>
+  <summary>Welcome To Iceberg</summary>
 
-[test page 2](https://github.com/DianaMcOde/Vanilla/wiki/test-page-2)
+  * [Home](https://github.com/DianaMcOde/Vanilla/wiki/Home)
+<details>
+  <summary>Test Pages</summary>
 
-[test page 3](https://github.com/DianaMcOde/Vanilla/wiki/test-page-3)
+  * [test page 2](https://github.com/DianaMcOde/Vanilla/wiki/test-page-2)
+  *  [test page 3](https://github.com/DianaMcOde/Vanilla/wiki/test-page-3)
+
+</details>
+
+
+
+
+
+
