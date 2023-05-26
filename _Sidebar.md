@@ -2,9 +2,7 @@
 
 <details>
   <summary>Welcome To Iceberg</summary>
-
   * [Home](https://github.com/DianaMcOde/Vanilla/wiki/Home)
-
 </details>
 
 <details>
