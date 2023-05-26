@@ -1,7 +1,8 @@
 ### Table of Contents
 
 <details>
-  <summary>Welcome To Iceberg</summary>
+  <summary>Welcome To Iceberg</summary> 
+
   * [Home](https://github.com/DianaMcOde/Vanilla/wiki/Home)
 </details>
 
